@@ -1,0 +1,3 @@
+Credenciales para poder acceder al sistema 
+usuario = admin; contraseña admin1234
+usuario = docente; contraseña docente1234
